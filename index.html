@@ -10,9 +10,25 @@
   <meta property="og:type" content="website" />
   <meta property="og:title" content="RF-DROPO: Data-Efficient Adaptive Domain Randomization for Zero-Shot Sim-to-Real Transfer of Soft Robot Control Policies" />
   <meta property="og:description" content="RF-DROPO: an offline adaptive domain randomization method that uses as few as a single real-world trajectory to train RL policies in simulation and transfer them to real soft robots." />
-  <meta property="og:image" content="assets/teaser.png" />
+  <meta property="og:url" content="https://andreaprotopapa.github.io/rfdropo/" />
+  <meta property="og:image" content="https://andreaprotopapa.github.io/rfdropo/assets/teaser.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="theme-color" content="#0ea5e9" />
+
+  <!-- Google Scholar indexing -->
+  <meta name="citation_title" content="RF-DROPO: Data-Efficient Adaptive Domain Randomization for Zero-Shot Sim-to-Real Transfer of Soft Robot Control Policies" />
+  <meta name="citation_author" content="Protopapa, Andrea" />
+  <meta name="citation_author" content="Tiboni, Gabriele" />
+  <meta name="citation_author" content="Vandaele, Julien" />
+  <meta name="citation_author" content="Tommasi, Tatiana" />
+  <meta name="citation_author" content="Camoriano, Raffaello" />
+  <meta name="citation_author" content="Duriez, Christian" />
+  <meta name="citation_author" content="Averta, Giuseppe" />
+  <meta name="citation_journal_title" content="The International Journal of Robotics Research" />
+  <meta name="citation_publication_date" content="2026" />
+  <meta name="citation_arxiv_id" content="2612.34831" />
+  <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2612.34831" />
+  <!-- TODO: add citation_doi, citation_volume, citation_issue, citation_firstpage once the IJRR DOI is assigned -->
 
   <!-- Favicon (optional; replace with your own) -->
   <link rel="icon" href="assets/favicon.png" />
@@ -81,6 +97,7 @@
     .hero{ padding:72px 0 36px; }
     .hero h1{ font-size: clamp(28px, 4.5vw, 56px); line-height:1.05; margin:0 0 10px; }
     .tagline{ font-size: clamp(16px, 2.2vw, 22px); color:var(--muted); margin:0 0 16px; }
+    .venue{ display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin:0 0 14px; color:var(--muted); }
     .badge{ display:inline-flex; align-items:center; gap:6px; background:linear-gradient(135deg, var(--brand), var(--brand-2)); color:white; padding:8px 12px; border-radius:999px; font-weight:600; box-shadow: var(--shadow); }
     .cta{ display:flex; gap:12px; flex-wrap:wrap; margin-top: 18px }
     .btn{ display:inline-flex; align-items:center; gap:8px; border:1px solid var(--border); padding:10px 14px; border-radius:12px; background:var(--panel); color:var(--text); font-weight:600 }
@@ -182,8 +199,8 @@
         <a href="#overview">Overview</a>
         <!-- <a href="#results">Results</a> -->
         <a href="#video">Video</a>
-        <!-- <a href="#bibtex">BibTeX</a> -->
-        <!-- <a href="#resources">Resources</a> -->
+        <a href="#resources">Resources</a>
+        <a href="#bibtex">BibTeX</a>
       </div>
       <div class="nav-controls">
         <button class="theme-toggle" id="themeBtn" aria-label="Toggle color theme">🌓 Theme</button>
@@ -198,7 +215,8 @@
 
   <header class="container hero">
     <div>
-      <h1>RF-DROPO: Data-Efficient Adaptive Domain Randomization for Zero-Shot Sim-to-Real Transfer of Soft Robot Control Policies <span style="opacity:.6">(under review)</span></h1>
+      <h1>RF-DROPO: Data-Efficient Adaptive Domain Randomization for Zero-Shot Sim-to-Real Transfer of Soft Robot Control Policies</h1>
+      <p class="venue"><span class="badge">IJRR 2026</span> Accepted to <em>The International Journal of Robotics Research</em></p>
       <p class="tagline">The first Offline Adaptive Domain Randomization method that needs as few as a single real‑world trajectory to estimate dynamics, fully train in simulation, and zero-shot transfer policies to real soft robots reliably.</p>
 
       <div class="authors author-list">
@@ -226,8 +244,9 @@
       </div>
 
       <div class="cta">
-        <!-- <a class="btn" href="#" target="_blank">📄 Paper (PDF)</a>
-        <a class="btn" href="#resources">💻 Code</a> -->
+        <a class="btn" href="https://arxiv.org/pdf/2612.34831" target="_blank" rel="noopener">📄 Paper (PDF)</a>
+        <a class="btn" href="https://arxiv.org/abs/2612.34831" target="_blank" rel="noopener">📚 arXiv</a>
+        <a class="btn" href="#resources">💻 Code</a>
         <!-- <a class="btn" href="#resources">🗂️ Dataset</a> -->
         <a class="btn" href="#video">▶️ Video</a>
       </div>
@@ -307,39 +326,40 @@
       -->
     </section>
 
-    <!--
     <section id="resources">
       <div class="grid two">
         <div class="card">
           <h2>Paper & Resources</h2>
           <ul>
-            <li>📄 <a href="#" target="_blank">Paper (PDF)</a> · <a href="#" target="_blank">arXiv</a> · <a href="#" target="_blank">DOI</a></li>
-            <li>💻 <a href="#" target="_blank">Code (GitHub)</a>
-                · <a href="#" target="_blank">Model Weights</a>
+            <li>📄 <a href="https://arxiv.org/pdf/2612.34831" target="_blank" rel="noopener">Paper (PDF)</a> · <a href="https://arxiv.org/abs/2612.34831" target="_blank" rel="noopener">arXiv</a>
+              <!-- · <a href="https://doi.org/XX.XXXX/XXXXX" target="_blank" rel="noopener">DOI</a> TODO: add once assigned -->
             </li>
-            <li>🗂️ <a href="#" target="_blank">Dataset / Data Card</a></li>
-            <li>🎥 <a href="#video">Project Video</a> · <a href="#" target="_blank">Slides</a> · <a href="#" target="_blank">Poster</a></li>
-            <li>📰 <a href="#" target="_blank">Press Kit</a> (teaser, logos, one‑pager)</li>
+            <li>💻 Code:
+              <ul>
+                <li><a href="https://github.com/andreaprotopapa/rf-dropo" target="_blank" rel="noopener">rf-dropo</a>: the RF-DROPO algorithm (Python package)</li>
+                <li><a href="https://github.com/andreaprotopapa/sofa-dr-rl" target="_blank" rel="noopener">sofa-dr-rl</a>: SOFA tasks (TrunkReach, TrunkPush, TrunkPushObstacle), experiments, real-robot deployment and figures</li>
+                <li><a href="https://github.com/andreaprotopapa/genesis-worm" target="_blank" rel="noopener">genesis-worm</a>: Worm task in Genesis</li>
+              </ul>
+            </li>
+            <li>🎥 <a href="#video">Supplementary Video</a></li>
           </ul>
         </div>
         <div class="card">
           <h2>BibTeX</h2>
-            <pre class="code" id="bibtex">@article{Protopapa2025RFDROPO,
-            title   = {RF-DROPO: Data-Efficient Adaptive Domain Randomization for Zero-Shot Sim-to-Real Transfer of Soft Robot Control Policies},
-            author  = {Protopapa, Andrea and Tiboni, Gabriele and Vandaele, Julien and Tommasi, Tatiana and Camoriano, Raffaello and Duriez, Christian and Averta, Giuseppe},
-            journal = {XXX},
-            year    = {XXXX},
-            volume  = {XX},
-            number  = {X},
-            pages   = {XXX},
-            doi     = {XX.XXXX/ToBeAssigned},
-            url     = {https://your-github-io-site/}
-            }</pre>
+<pre class="code" id="bibtex">@article{protopapa2026rfdropo,
+  title         = {RF-DROPO: Data-Efficient Adaptive Domain Randomization for Zero-Shot Sim-to-Real Transfer of Soft Robot Control Policies},
+  author        = {Protopapa, Andrea and Tiboni, Gabriele and Vandaele, Julien and Tommasi, Tatiana and Camoriano, Raffaello and Duriez, Christian and Averta, Giuseppe},
+  journal       = {The International Journal of Robotics Research},
+  year          = {2026},
+  note          = {To appear},
+  eprint        = {2612.34831},
+  archivePrefix = {arXiv},
+  url           = {https://arxiv.org/abs/2612.34831}
+}</pre>
           <button class="btn" id="copyBib">📋 Copy</button>
         </div>
       </div>
-    </section> 
-    -->
+    </section>
 
     <!--
         <section class="card">
@@ -405,10 +425,8 @@
     <section>
       <div class="card">
         <h2>FAQ</h2>
-        <details><summary>Will you release the code/models?</summary>
-          <p>Yes, upon camera‑ready. 
-            <!-- Watch the GitHub repo for updates. -->
-          </p>
+        <details><summary>Where can I find the code?</summary>
+          <p>The code is open source on GitHub: the algorithm is in <a href="https://github.com/andreaprotopapa/rf-dropo" target="_blank" rel="noopener">rf-dropo</a>, the SOFA experiments and real-robot code in <a href="https://github.com/andreaprotopapa/sofa-dr-rl" target="_blank" rel="noopener">sofa-dr-rl</a>, and the Worm task in <a href="https://github.com/andreaprotopapa/genesis-worm" target="_blank" rel="noopener">genesis-worm</a>.</p>
         </details>
         <!--
           <details><summary>How does this compare to Baseline X?</summary>
@@ -419,7 +437,7 @@
     </section>
 
     <footer class="container">
-      <div class="small">© 2025 Andrea Protopapa. All Rights Reserved. Last updated: <span id="lastUpdated"></span>.</div>
+      <div class="small">© 2026 Andrea Protopapa. All Rights Reserved. Last updated: 2026-12-23.</div>
     </footer>
   </main>
 
@@ -488,9 +506,6 @@
     });
     modal.addEventListener('click', ()=>{ modal.classList.remove('open'); modal.setAttribute('aria-hidden','true'); modalImg.src=''; });
     window.addEventListener('keydown', (e)=>{ if(e.key==='Escape') { modal.classList.remove('open'); modal.setAttribute('aria-hidden','true'); } });
-
-    // Last updated timestamp
-    document.getElementById('lastUpdated').textContent = new Date().toISOString().slice(0,10);
   </script>
 
   <!-- Performance tips: 
