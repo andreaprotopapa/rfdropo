@@ -4,7 +4,7 @@ Project page for the paper accepted to **The International Journal of Robotics R
 
 Andrea Protopapa, Gabriele Tiboni, Julien Vandaele, Tatiana Tommasi, Raffaello Camoriano, Christian Duriez, Giuseppe Averta
 
-[Website](https://andreaprotopapa.github.io/rfdropo/) / [arXiv](https://arxiv.org/abs/2612.34831) / [PDF](https://arxiv.org/pdf/2612.34831) / Code: [rf-dropo](https://github.com/andreaprotopapa/rf-dropo), [sofa-dr-rl](https://github.com/andreaprotopapa/sofa-dr-rl), [genesis-worm](https://github.com/andreaprotopapa/genesis-worm)
+[Website](https://andreaprotopapa.github.io/rfdropo/) / [arXiv](https://arxiv.org/abs/2612.34831) / [PDF](https://arxiv.org/pdf/2612.34831) / Code: [rf-dropo](https://github.com/andreaprotopapa/rf-dropo), [sofa-dr-rl](https://github.com/andreaprotopapa/sofa-dr-rl), [genesis-dr-rl](https://github.com/andreaprotopapa/genesis-dr-rl)
 
 ## Citation
 
