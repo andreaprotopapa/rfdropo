@@ -69,6 +69,8 @@
 
     /* Navigation structure */
     .nav-brand{ display:flex; align-items:center; gap:12px; }
+    .nav .home-link{ flex-shrink:0; white-space:nowrap; font-size:14px; font-weight:700; color:var(--muted); border:1px solid var(--border); border-radius:999px; padding:6px 12px; background:var(--panel); }
+    .nav .home-link:hover{ color:var(--brand); background:var(--panel); }
     .nav-links{ display:flex; gap:16px; align-items:center; }
     .nav-controls{ display:flex; gap:12px; align-items:center; }
 
@@ -154,6 +156,8 @@
         visibility:visible; 
       }
       .nav a{ padding: 12px 16px; font-size: 16px; width:100%; text-align:center; border-radius:12px; }
+      .nav .home-link{ width:auto; padding:6px 12px; font-size:14px; border-radius:999px; }
+      .nav-brand .badge{ white-space:nowrap; }
       .hero{ padding: 40px 0 20px; }
       .hero h1{ font-size: clamp(24px, 6vw, 32px); }
       .tagline{ font-size: clamp(14px, 4vw, 18px); }
@@ -179,7 +183,9 @@
     .modal.open{ display:grid }
     .modal-content{ max-width:min(1200px, 92vw); max-height: 88vh }
 
-    footer{ color:var(--muted); padding:40px 0 80px; }
+    footer{ color:var(--muted); padding:40px 0 80px; text-align:center; }
+    footer p{ margin:0.35rem 0; }
+    footer .footer-contact a{ color:var(--brand); font-weight:700; }
     .small{ font-size: 14px; color: var(--muted) }
 
     /* Team member images */
@@ -192,6 +198,7 @@
   <nav class="nav">
     <div class="container nav-inner">
       <div class="nav-brand">
+        <a class="home-link" href="https://andreaprotopapa.github.io/">← Home</a>
         <span class="badge">RF-DROPO</span>
       </div>
       <div class="nav-links" id="navLinks">
@@ -437,7 +444,9 @@
     </section>
 
     <footer class="container">
-      <div class="small">© 2026 Andrea Protopapa. All Rights Reserved. Last updated: 2026-12-23.</div>
+      <p><a href="https://andreaprotopapa.github.io/">← Back to Andrea Protopapa's homepage</a></p>
+      <p class="footer-contact">Questions? Contact: <a href="mailto:andrea.protopapa@polito.it">andrea.protopapa@polito.it</a></p>
+      <div class="small" style="margin-top:1rem">© 2026 Andrea Protopapa. All Rights Reserved. Last updated: 2026-12-27.</div>
     </footer>
   </main>
 
